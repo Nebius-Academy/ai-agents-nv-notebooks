@@ -181,7 +181,7 @@ def build_image(env: dict[str, str]) -> None:
 
 def _render_policy(env: dict[str, str], directory: Path) -> Path:
     """Fill the Token Factory region into policy.yaml; return the rendered file."""
-    region = env.get("TOKEN_FACTORY_REGION") or "us-central1"
+    region = env.get("TOKEN_FACTORY_REGION") or "eu-north1"
     if not REGION_PATTERN.fullmatch(region):
         raise SystemExit(f"Invalid TOKEN_FACTORY_REGION: {region!r}")
     rendered = directory / "policy.yaml"

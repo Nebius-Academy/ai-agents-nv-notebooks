@@ -5,10 +5,10 @@ import os
 
 from langchain_nebius import ChatNebius
 
-LEAD_MODEL_NAME = os.environ.get("LEAD_MODEL", "MiniMaxAI/MiniMax-M3")
-WORKER_MODEL_NAME = os.environ.get("WORKER_MODEL", "MiniMaxAI/MiniMax-M3")
+LEAD_MODEL_NAME = os.environ.get("LEAD_MODEL", "nvidia/Nemotron-3.5-Super-VL")
+WORKER_MODEL_NAME = os.environ.get("WORKER_MODEL", "nvidia/Nemotron-3_5-Lightning")
 # Keep the client endpoint aligned with the OpenShell policy and provider profile.
-REGION = os.environ.get("TOKEN_FACTORY_REGION", "us-central1")
+REGION = os.environ.get("TOKEN_FACTORY_REGION", "eu-north1")
 BASE_URL = f"https://api.tokenfactory.{REGION}.nebius.com/v1/"
 
 # The sandbox receives the credential as TOFA_API_KEY; ChatNebius would otherwise
